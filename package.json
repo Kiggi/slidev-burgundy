@@ -1,5 +1,5 @@
 {
-  "name": "slidev-theme-burgundy",
+  "name": "@kiggi/slidev-theme-burgundy",
   "version": "0.1.0",
   "description": "A Slidev theme in deep burgundy, warm taupe and smoke white, with every built-in Slidev layout plus extras",
   "author": "Kiggi",
@@ -11,6 +11,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/Kiggi/slidev-burgundy"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   },
   "engines": {
     "node": ">=18.0.0",

@@ -4,19 +4,32 @@ A [Slidev](https://sli.dev) theme in night bordeaux, dusty taupe and white smoke
 
 ## Use it
 
+The theme is published to GitHub Packages as `@kiggi/slidev-theme-burgundy`. GitHub Packages needs a sign-in even for public packages, so add an `.npmrc` next to your deck:
+
+```ini
+@kiggi:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+`GITHUB_TOKEN` must be a GitHub token with the `read:packages` scope. Then install the theme:
+
 ```bash
-npm i -D github:Kiggi/slidev-burgundy
+npm i -D @kiggi/slidev-theme-burgundy
 ```
 
 ```yaml
 ---
-theme: burgundy        # or the path to this folder, e.g. ./slidev-burgundy
+theme: '@kiggi/slidev-theme-burgundy'
 themeConfig:
   footer: "Your company"   # left side of the footer on every slide
 ---
 ```
 
 To see every layout, run `npm install` then `npm run dev` in this repository. That opens `example.md`, which shows all 30 slides.
+
+## Release a new version
+
+Push a tag such as `v0.2.0`. The Package workflow builds the example deck, sets the package version from the tag and publishes it to GitHub Packages. Every push and pull request also runs the build, without publishing. You can also start a publish by hand from the Actions tab, which uses the version in `package.json`.
 
 ## Layouts
 
