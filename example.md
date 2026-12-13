@@ -14,7 +14,9 @@ footerRight: "[Date]"
 
 A one-line subtitle that frames the story of this deck.
 
-<!-- Layout: cover -->
+<!--
+Layout: cover. Cover slide. Replace the title, subtitle, presenter name and date.
+-->
 
 ---
 layout: intro
@@ -33,6 +35,10 @@ meta:
 
 Two sentences of context: who this is for, and what they will take away by the end.
 
+<!--
+Layout: intro. Introduces the talk and the presenter.
+-->
+
 ---
 layout: agenda
 items:
@@ -50,6 +56,10 @@ items:
 
 # What we'll cover
 
+<!--
+Layout: agenda. Table of contents for the talk.
+-->
+
 ---
 layout: section
 number: "01"
@@ -59,6 +69,10 @@ number: "01"
 
 A short line describing what this part of the talk covers.
 
+<!--
+Layout: section. Opens a new part of the talk.
+-->
+
 ---
 layout: default
 ---
@@ -67,11 +81,15 @@ layout: default
 
 # A slide title in one line
 
-**The everyday layout: a title and a short body.** Lead with the point, then back it up.
+<p class="lead" style="color: var(--b-fg)">The everyday layout: a title and a short body. Lead with the point, then back it up.</p>
 
 - First supporting point, in one line
 - Second point that builds on the first
 - Third point that leads to the conclusion
+
+<!--
+Layout: default. The everyday layout: title plus any content.
+-->
 
 ---
 layout: center
@@ -83,6 +101,10 @@ layout: center
 
 Good for a single message, a question to the room, or a pause between ideas.
 
+<!--
+Layout: center. Content centred on the slide.
+-->
+
 ---
 layout: statement
 ---
@@ -90,6 +112,10 @@ layout: statement
 ###### Key message
 
 # One bold idea, stated plainly, that the audience should *remember*.
+
+<!--
+Layout: statement. One bold idea.
+-->
 
 ---
 layout: fact
@@ -101,6 +127,10 @@ footer: "Source: [source]"
 # [__%]
 
 of [audience] say [finding]. One line on why this number matters.
+
+<!--
+Layout: fact. One number, shown big.
+-->
 
 ---
 layout: stats
@@ -118,6 +148,10 @@ stats:
 
 # Three figures that tell the story
 
+<!--
+Layout: stats. Several key figures.
+-->
+
 ---
 layout: quote
 ---
@@ -127,6 +161,10 @@ layout: quote
 # A short, memorable quote from a customer, partner or expert goes here.
 
 **[Name]** · [Role, organisation]
+
+<!--
+Layout: quote. A quote from a customer, partner or expert.
+-->
 
 ---
 layout: two-cols
@@ -143,6 +181,10 @@ layout: two-cols
 - First supporting point, in one line
 - Second point that builds on the first
 - Third point that leads to the conclusion
+
+<!--
+Layout: two-cols. Title on the left, body on the right.
+-->
 
 ---
 layout: two-cols-header
@@ -163,6 +205,10 @@ Two or three sentences for the first side of the argument. Keep both columns abo
 ### Right column
 
 Two or three sentences for the second side, so the audience can compare them at a glance.
+
+<!--
+Layout: two-cols-header. A heading across both columns, then the two sides.
+-->
 
 ---
 layout: three-cols
@@ -196,6 +242,10 @@ One or two lines that explain the second idea and who it helps.
 
 One or two lines that explain the third idea and what it changes.
 
+<!--
+Layout: three-cols. For features, pillars or options.
+-->
+
 ---
 layout: comparison
 ---
@@ -216,6 +266,10 @@ layout: comparison
 - How it removes that pain point
 - What it saves, as a figure
 
+<!--
+Layout: comparison. Before and after, or pros and cons.
+-->
+
 ---
 layout: default
 ---
@@ -233,6 +287,10 @@ layout: default
 | Risk | Low | Medium | High |
 | Expected impact | Modest | Strong | Uncertain |
 
+<!--
+Layout: default. Options against criteria, as a markdown table.
+-->
+
 ---
 layout: image-left
 ---
@@ -241,7 +299,11 @@ layout: image-left
 
 # Pair a strong image with a short story
 
-Set `image:` in the frontmatter to fill the left side. Keep the copy to two or three sentences so the picture does the work.
+Replace the block on the left with a photo by setting `image:` in the frontmatter. Keep the copy to two or three sentences so the picture does the work.
+
+<!--
+Layout: image-left. Replace the placeholder block with a picture.
+-->
 
 ---
 layout: image-right
@@ -251,12 +313,20 @@ layout: image-right
 
 # Text on the left, picture on the right
 
-Set `image:` in the frontmatter to fill the right side.
+Replace the block on the right with a photo by setting `image:` in the frontmatter. Keep the copy to two or three sentences so the picture does the work.
+
+<!--
+Layout: image-right. Replace the placeholder block with a picture.
+-->
 
 ---
 layout: image
 footer: "[Photo credit]"
 ---
+
+<!--
+Layout: image. A picture that covers the whole slide.
+-->
 
 ---
 layout: image-caption
@@ -269,14 +339,22 @@ footer: "[Photo credit]"
 
 One supporting line that tells the audience what they are looking at.
 
+<!--
+Layout: image-caption. Full-bleed photo with a text overlay; the shade keeps the text readable.
+-->
+
 ---
 layout: iframe
-url: https://sli.dev
+url: /embed.html
 ---
+
+<!--
+Layout: iframe. A live page fills the slide.
+-->
 
 ---
 layout: iframe-left
-url: https://sli.dev
+url: /embed.html
 ---
 
 ###### Live demo
@@ -285,9 +363,13 @@ url: https://sli.dev
 
 The live page sits on the left. Use this side to say what to watch for and why it matters.
 
+<!--
+Layout: iframe-left. Live page on the left, text on the right.
+-->
+
 ---
 layout: iframe-right
-url: https://sli.dev
+url: /embed.html
 ---
 
 ###### Live demo
@@ -295,6 +377,10 @@ url: https://sli.dev
 # The story, then the demo
 
 Text on the left, the live page on the right. Keep the copy short so eyes move to the demo.
+
+<!--
+Layout: iframe-right. Text on the left, live page on the right.
+-->
 
 ---
 layout: timeline
@@ -317,24 +403,32 @@ steps:
 
 # Milestones ahead
 
+<!--
+Layout: timeline. Milestones or process steps.
+-->
+
 ---
 layout: chart
 footer: "Source: [source]"
 big: "[+__%]"
 data:
-  - { label: Q1, value: 14, display: "[__]" }
-  - { label: Q2, value: 18, display: "[__]" }
-  - { label: Q3, value: 22, display: "[__]" }
-  - { label: Q4, value: 25, display: "[__]" }
-  - { label: Q1, value: 30, display: "[__]" }
-  - { label: Q2, value: 37, display: "[__]" }
+  - { label: Q1, value: 140, display: "[__]" }
+  - { label: Q2, value: 180, display: "[__]" }
+  - { label: Q3, value: 220, display: "[__]" }
+  - { label: Q4, value: 250, display: "[__]" }
+  - { label: Q1, value: 300, display: "[__]" }
+  - { label: Q2, value: 370, display: "[__]" }
 ---
 
 ###### Data
 
 # Growth by quarter
 
-Say what the chart shows in one sentence: the trend, and the number to remember. The bar values here are placeholders.
+Say what the chart shows in one sentence: the trend, and the number to remember.
+
+<!--
+Layout: chart. Set each bar's value in the frontmatter, and keep the highlight on the bar you talk about.
+-->
 
 ---
 layout: code
@@ -348,18 +442,22 @@ Keep it under twelve lines. Highlight the line you are talking about and explain
 
 ::right::
 
-```ts {7}
+```js {7}
 // Fetch results and keep the best ones
-async function topResults(query: string, limit = 5) {
-  const res = await fetch(`/api/search?q=${query}`)
-  const items = await res.json()
+async function topResults(query, limit = 5) {
+  const res = await fetch(`/api/search?q=${query}`);
+  const items = await res.json();
 
   return items
-    .filter(item => item.score > 0.8)
+    .filter((item) => item.score > 0.8)
     .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
+    .slice(0, limit);
 }
 ```
+
+<!--
+Layout: code. Code next to its explanation. The highlighted line is set with {7} after the language name.
+-->
 
 ---
 layout: team
@@ -373,6 +471,10 @@ people:
 ###### Team
 
 # The people behind this
+
+<!--
+Layout: team. Swap the initials for portraits with image: if you have them.
+-->
 
 ---
 layout: full
@@ -394,6 +496,10 @@ layout: full
   </div>
 </div>
 
+<!--
+Layout: full. Content uses the entire slide, with no padding.
+-->
+
 ---
 layout: none
 ---
@@ -406,6 +512,10 @@ A blank starting point with only the deck's typefaces. Build your own arrangemen
 
 </div>
 
+<!--
+Layout: none. No layout styling at all.
+-->
+
 ---
 layout: qna
 contact:
@@ -413,6 +523,18 @@ contact:
   - "[company.com]"
 ---
 
+###### Thank you
+
+# Questions &amp; discussion
+
+<!--
+Layout: qna. Questions and how to reach you.
+-->
+
 ---
 layout: end
 ---
+
+<!--
+Layout: end. The last slide of the talk.
+-->
