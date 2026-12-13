@@ -1,0 +1,49 @@
+{
+  "name": "slidev-theme-burgundy",
+  "version": "0.1.0",
+  "description": "A Slidev theme in deep burgundy, warm taupe and smoke white, with every built-in Slidev layout plus extras",
+  "author": "Kiggi",
+  "license": "MIT",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kiggi/slidev-burgundy"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "slidev": ">=52.0.0"
+  },
+  "files": [
+    "components",
+    "layouts",
+    "styles",
+    "utils"
+  ],
+  "scripts": {
+    "dev": "slidev example.md",
+    "build": "slidev build example.md",
+    "export": "slidev export example.md",
+    "screenshot": "slidev export example.md --format png"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@slidev/cli": "^53.3.0",
+    "playwright-chromium": "^1.49.0"
+  },
+  "slidev": {
+    "colorSchema": "light",
+    "highlighter": "shiki",
+    "defaults": {
+      "fonts": {
+        "sans": "Manrope",
+        "serif": "Fraunces",
+        "mono": "JetBrains Mono",
+        "weights": "400,500,600,700",
+        "provider": "google"
+      }
+    }
+  }
+}

@@ -1,0 +1,176 @@
+/*
+ * Burgundy theme for Slidev.
+ * Palette: black #0a0908, night bordeaux #49111c, white smoke #f2f4f3,
+ * dusty taupe #a9927d, stone brown #5e503f.
+ * Type: Fraunces for headings, Manrope for text, JetBrains Mono for code.
+ * Sizes are for Slidev's default 980 x 552 canvas.
+ */
+
+:root {
+  --b-black: #0a0908;
+  --b-wine: #49111c;
+  --b-smoke: #f2f4f3;
+  --b-taupe: #a9927d;
+  --b-stone: #5e503f;
+  --b-serif: 'Fraunces', Georgia, serif;
+  --b-sans: 'Manrope', Arial, sans-serif;
+  --b-mono: 'JetBrains Mono', 'Courier New', monospace;
+  --slidev-theme-primary: #49111c;
+}
+
+/* Tones: every layout takes a `tone` of light, dark or wine */
+.tone-light {
+  --b-bg: #f2f4f3; --b-fg: #0a0908; --b-soft: #5e503f; --b-accent: #49111c;
+  --b-line: #0a0908; --b-hair: #cdc4ba; --b-panel: #e8e4df;
+}
+.tone-dark {
+  --b-bg: #0a0908; --b-fg: #f2f4f3; --b-soft: #cfc6bc; --b-accent: #a9927d;
+  --b-line: #a9927d; --b-hair: #3a322b; --b-panel: #1c1916;
+}
+.tone-wine {
+  --b-bg: #49111c; --b-fg: #f2f4f3; --b-soft: #e6d9d3; --b-accent: #a9927d;
+  --b-line: #a9927d; --b-hair: #6e2a35; --b-panel: #3a0d16;
+}
+
+/* Base */
+.slidev-layout.burgundy {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 56px 64px 72px;
+  display: flex;
+  flex-direction: column;
+  background: var(--b-bg);
+  color: var(--b-fg);
+  font-family: var(--b-sans);
+  font-size: 14px;
+}
+.burgundy h1 {
+  font-family: var(--b-serif);
+  font-weight: 400;
+  font-size: 44px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--b-fg);
+  margin: 0 0 20px;
+}
+.burgundy h2 {
+  font-family: var(--b-serif);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--b-fg);
+  margin: 0 0 14px;
+}
+.burgundy h3 {
+  font-family: var(--b-sans);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--b-fg);
+  margin: 0 0 8px;
+}
+/* h6 is the small label above a title */
+.burgundy h6 {
+  font-family: var(--b-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--b-accent);
+  opacity: 1;
+  margin: 0 0 16px;
+  padding: 0;
+}
+.burgundy p { font-size: 14px; line-height: 1.5; color: var(--b-soft); margin: 0 0 12px; }
+.burgundy strong { color: var(--b-fg); font-weight: 700; }
+.burgundy a { color: var(--b-accent); border-bottom: 1px solid currentColor; text-decoration: none; }
+.burgundy ul, .burgundy ol { margin: 0 0 12px; padding-left: 20px; }
+.burgundy li { font-size: 14px; line-height: 1.5; color: var(--b-soft); padding: 4px 0; }
+.burgundy li::marker { color: var(--b-accent); }
+.burgundy hr { border: none; border-top: 1px solid var(--b-hair); margin: 20px 0; }
+.burgundy blockquote {
+  background: none;
+  border-left: 3px solid var(--b-accent);
+  border-radius: 0;
+  color: var(--b-fg);
+  font-family: var(--b-serif);
+  font-size: 20px;
+  padding: 4px 0 4px 18px;
+}
+.burgundy blockquote p { color: var(--b-fg); font-size: inherit; margin: 0; }
+
+/* Tables */
+.burgundy table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.burgundy th {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  text-align: left; color: var(--b-fg); padding: 10px 12px; border-bottom: 2px solid var(--b-accent);
+}
+.burgundy td { padding: 11px 12px; color: var(--b-soft); border-bottom: 1px solid var(--b-hair); }
+.burgundy td:first-child { color: var(--b-fg); font-weight: 600; }
+.burgundy th.rec, .burgundy td.rec { background: var(--b-wine); color: var(--b-smoke); }
+
+/* Code */
+.burgundy { --slidev-code-background: var(--b-panel); }
+.burgundy code { font-family: var(--b-mono); }
+.burgundy .slidev-code { border-radius: 0; font-size: 13px; line-height: 1.6; }
+
+/* Helpers you can use in markdown */
+.burgundy .lead { font-size: 18px; line-height: 1.4; color: var(--b-soft); max-width: 560px; }
+.burgundy .rule { width: 60px; height: 2px; background: var(--b-taupe); margin: 24px 0 20px; }
+.burgundy .spacer { flex: 1; }
+
+/* Footer */
+.b-foot {
+  position: absolute;
+  left: 64px;
+  right: 64px;
+  bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--b-soft);
+  pointer-events: none;
+}
+
+/* Media placeholder, shown when no image is given */
+.b-media {
+  background-color: var(--b-stone);
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.b-media-hint {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--b-smoke);
+}
+
+/* Frame around an iframe */
+.b-frame {
+  border: 1px solid var(--b-line);
+  background: #fbfaf8;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.b-frame-bar {
+  height: 30px;
+  flex: none;
+  background: #e8e4df;
+  border-bottom: 1px solid var(--b-line);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+}
+.b-frame-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--b-taupe); }
+.b-frame-url {
+  margin-left: 8px; font-size: 11px; color: var(--b-stone);
+  background: var(--b-smoke); padding: 1px 10px; border-radius: 3px;
+}
+.b-frame-body { position: relative; flex: 1; }
