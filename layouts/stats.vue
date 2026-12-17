@@ -1,11 +1,12 @@
 <!--
   stats: several key figures.
-  Frontmatter: `stats`, a list of { value, label }. Write the slide title in the content. Tone: dark.
+  Frontmatter: `stats`, a list of { value, label, cite? }.
+  `cite` is a reference id (or several, comma-separated), shown as [n] after the label. Write the slide title in the content. Tone: dark.
 -->
 <script setup lang="ts">
 defineProps({
   tone: { type: String, default: 'dark' },
-  stats: { type: Array as () => { value: string, label: string }[], default: () => [] },
+  stats: { type: Array as () => { value: string, label: string, cite?: string }[], default: () => [] },
 })
 </script>
 
@@ -15,7 +16,7 @@ defineProps({
     <div class="b-stats-grid" :style="{ gridTemplateColumns: `repeat(${stats.length || 1}, 1fr)` }">
       <div v-for="(s, i) in stats" :key="i" class="b-stat">
         <span class="b-stat-num">{{ s.value }}</span>
-        <p>{{ s.label }}</p>
+        <p>{{ s.label }}<Cite v-if="s.cite" :id="s.cite" /></p>
       </div>
     </div>
     <SlideFooter />
